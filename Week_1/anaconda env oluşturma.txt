@@ -1,0 +1,48 @@
+env: environment( proje için gerekli kütüphane ve
+framework'lerin yüklü olduğu ortam)
+
+Anaconda environment'i oluşturmak için:
+NOT: internete bağlı olduğunuzdan emin olun!!!
+
+Adım 1) Anaconda prompt'u açın
+Adım 2) Aşağıdaki komutu yazın:
+	conda create --name env_ybs4 python=3.10
+
+Adım 3) yukarıdaki komutu çalıştırdıktan sonra
+size y ve n harflerini cevap kabul edecek şekilde
+bir soru sorulacak. y harfini tıklayıp enter'layınız.
+
+Adım 4) Gerekli ortam (env) bağımlılıklarını
+kurduktan sonra (yukarıdaki işlem tamamlandıktan sonra)
+kurduğumuz env'i aktifleştirmek için aşağıdaki
+komutu yazıyoruz:
+	conda activate env_ybs4
+
+Adım 5) Env'i aktifleştirdikten sonra kurulumunu
+yapmak istediğimiz kütüphaneleri pip install ön ekiyle
+yazıyoruz.
+
+Örneğin; opencv kütüphanesini kurmak için aşağıdaki
+kodu yazıyoruz:
+	pip install opencv-python
+	pip install matplotlib
+	pip install ipykernel
+
+Adım 6) Kurulumları yaptıktan sonra env'i jupyter
+notebook ile entegre etmek için aşağıdaki kodu
+yazıyoruz:
+	python -m ipykernel install --user --name env_ybs4
+
+Adım 7) Jupyter notebook için tarayıcıyı ve
+jupyter notebook simgesi olan terminali kapatın
+
+Adım 8) Tekrar çalıştır kısmına jupyter yazıp
+çıkan uygulamalardan jupyter'i çalıştırın.
+Tarayıcıda açıldıktan sonra sağ üstteki New yazan
+butona tıklayınca env isminizi görmeniz gerek
+
+Artık her kod dosyası oluşturduğunuzda kendi env
+isminize tıklayınca boş bir .ipynb uzantılı kod
+dosyası oluşturacaktır.
+
+
